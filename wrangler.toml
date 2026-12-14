@@ -9,7 +9,7 @@ compatibility_flags = ["nodejs_compat"]
 directory = "./public"
 
 [vars]
-DISABLE_API_SEARCH = "true"
+DISABLE_API_SEARCH = "false"
 LOG_LEVEL = "info"
 APP_URL = "https://idonthavespotify.<your-subdomain>.workers.dev"
 
